@@ -21,8 +21,7 @@ def order():
     uc = data.get("uc", "")
     player_id = data.get("player_id", "")
     confirm_id = data.get("confirm_id", "")
-
-        allowed_products = [
+    allowed_products = [
         "60 UC", "120 UC", "180 UC", "240 UC",
         "325 UC", "385 UC", "445 UC", "505 UC",
         "660 UC", "720 UC", "985 UC", "1320 UC",
