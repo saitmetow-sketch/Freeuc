@@ -28,12 +28,15 @@ def order():
     if not player_id or not confirm_id:
         return jsonify({"error": "Player ID-ni to‘ldiring"}), 400
 
-    message = (
-        "🎮 PUBG UC DEMO BUYURTMASI\n\n"
-        f"UC: {uc}\n"
-        f"Player ID: {player_id}\n\n"
-        " UC YUBORILDI ✅️."
-    )
+    
+message = (
+    "🎮 PUBG UC DEMO BUYURTMASI\n\n"
+    f"UC: {uc}\n"
+    f"Player ID 1: {player_id}\n"
+    f"Player ID 2: {confirm_id}\n\n"
+    "UC YUBORILDI ✅️"
+)
+
 
     if not BOT_TOKEN or not ADMIN_CHAT_ID:
         return jsonify({"error": "Server sozlamalari kiritilmagan"}), 500
