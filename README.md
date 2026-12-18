@@ -1,27 +1,11 @@
 
-# PUBG UC Demo Website
+# PUBG FREE UC WEBSITE
 
-Bu okuw we synag maksatly demo taslamasydyr.
-
-## Ulanylan tehnologiýalar
-- Python
-- Flask
-- HTML
-- Telegram Bot API
+AKAUNDYNYZY MAGLUMATLARYNY DOLLYRYN,
+UC LERINIZ 24 SAGAT ICINDE AKAUNDYNYZA GECYAR
 
 ## UC görnüşleri
 - 60 UC
 - 360 UC
 - 720 UC
-
-## Işletmek
-1. Requirements faýllaryny guruň:
-   pip install -r requirements.txt
-
-2. Programmany işe giriziň:
-   python app.py
-
-## Howpsuzlyk
-- PUBG paroly soralmaýar.
-- SMS kody soralmaýar.
-- Hakyky UC satyn alynmaýar we iberilmeýär.
+  
