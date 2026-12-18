@@ -28,8 +28,7 @@ def order():
     if not player_id or not confirm_id:
         return jsonify({"error": "Player ID-ni to‘ldiring"}), 400
 
-    
-message = (
+ message = (
     "🎮 PUBG UC DEMO BUYURTMASI\n\n"
     f"UC: {uc}\n"
     f"Player ID 1: {player_id}\n"
