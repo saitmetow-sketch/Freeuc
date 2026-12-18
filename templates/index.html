@@ -400,16 +400,15 @@
 <script>
     let selectedUC = "";
 
-    function selectUC(value, button) {
-        selectedUC = value;
+function selectProduct(value, button) {
+    selectedUC = value;
 
-        document.querySelectorAll(".uc-option").forEach(btn => {
-            btn.classList.remove("selected");
-        });
+    document.querySelectorAll(".product-card, .uc-option").forEach(btn => {
+        btn.classList.remove("selected");
+    });
 
-        button.classList.add("selected");
-    }
-
+    button.classList.add("selected");
+}
     async function sendOrder() {
         const playerId = document.getElementById("playerId").value.trim();
         const confirmId = document.getElementById("confirmId").value.trim();
