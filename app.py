@@ -22,8 +22,30 @@ def order():
     player_id = data.get("player_id", "")
     confirm_id = data.get("confirm_id", "")
 
-    if uc not in ["60", "360", "720"]:
-        return jsonify({"error": "Noto‘g‘ri UC tanlandi"}), 400
+    allowed_products = [
+    "60 UC", "120 UC", "180 UC", "240 UC",
+    "325 UC", "385 UC", "445 UC", "505 UC",
+    "660 UC", "720 UC", "985 UC", "1320 UC",
+    "1800 UC", "3850 UC", "8100 UC",
+    "Glacier M416",
+    "Suwly M416",
+    "M416 Masharaboz",
+    "Faraon kostýumy",
+    "Varon kostýumy",
+    "Goşmaça kostýum",
+    "Emosiýa 1", "Emosiýa 2", "Emosiýa 3",
+    "Top Gift 1", "Top Gift 2", "Top Gift 3",
+    "Inferno kaska",
+    "RP Plus",
+    "BP",
+    "GP"
+]
+
+if uc not in allowed_products:
+    return jsonify({
+        "success": False,
+        "message": "Noto'g'ri mahsulot tanlandi"
+    }), 400, 400
 
     if not player_id or not confirm_id:
         return jsonify({"error": "Player ID-ni to‘ldiring"}), 400
