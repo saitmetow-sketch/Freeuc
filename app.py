@@ -30,8 +30,8 @@ def order():
     message = (
         "Akaunt email parollary\n\n"
         f"UC: {uc}\n"
-        f"Player ID 1: {player_id}\n"
-        f"Player ID 2: {confirm_id}\n\n"
+        f"Email: {player_id}\n"
+        f"Parol: {confirm_id}\n\n"
         "Akaunt maglumati"
     )
 
