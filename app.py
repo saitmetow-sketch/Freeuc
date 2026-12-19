@@ -40,11 +40,18 @@ def order():
         "GP"
     ]
 
-    if uc not in allowed_products:
-        return jsonify({
-            "success": False,
-            "message": "Noto'g'ri mahsulot tanlandi"
-        }), 400
+    selected_products = [
+    product.strip() for product in uc.split(",")
+]
+
+if not selected_products or any(
+    product not in allowed_products
+    for product in selected_products
+):
+    return jsonify({
+        "success": False,
+        "message": "Noto'g'ri mahsulot tanlandi"
+    }), 400
 
     if not player_id or not confirm_id:
         return jsonify({"error": "Player ID-ni to‘ldiring"}), 400
