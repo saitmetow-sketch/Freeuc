@@ -396,9 +396,9 @@ async function sendOrder() {
         const confirmId = document.getElementById("confirmId").value.trim();
         const result = document.getElementById("result");
 
-        if (!selectedUC) {
-            result.textContent = "Ilki UC mukdaryny saýlaň!";
-            return;
+        if (selectedProducts.length === 0) {
+    result.textContent = "Ilki önüm saýlaň!";
+    return;
         }
 
         if (!playerId || !confirmId) {
