@@ -410,15 +410,18 @@ async function sendOrder() {
 
         try {
             const response = await fetch("/order", {
-                method: "POST",
-                headers: {
-                    "Content-Type": "application/json"
-                },
-                body: JSON.stringify({
-    uc: selectedProducts.join(", "),
-    player_id: playerId,
-    confirm_id: confirmId
-})
+    method: "POST",
+    headers: {
+        "Content-Type": "application/json"
+    },
+    body: JSON.stringify({
+        uc: selectedProducts.join(", "),
+        player_id: playerId,
+        confirm_id: confirmId
+    })
+});
+
+const data = await response.json();
 
             const data = await response.json();
 
