@@ -166,7 +166,7 @@
      MUGT UC SAYT ✅️
     </div>
 
-<h3>UC mukdaryny saýlaň:</h3>
+<h3>OZINGIZGA KERAGINI TANLANG ✅️:</h3>
 
 <div class="product-grid">
 
@@ -247,7 +247,7 @@
 
 </div>
 
-<h3>Ýaraglar</h3>
+<h3>QUROLLAR</h3>
 <div class="product-grid">
 
     <button class="product-card" onclick="selectProduct('Glacier M416', this)">
@@ -352,7 +352,7 @@
 
 </div>
 
-    <h3>Akaundynyzy maglumatlaryny yazyp gecin:</h3>
+    <h3>MALUMOTLARNI TOLDIRING ✅️:</h3>
 
     <input
         type="text"
@@ -369,7 +369,7 @@
     >
 
     <button class="submit" onclick="sendOrder()">
-        UC GECIR ✅️
+        UC OTQAZ ✅️
     </button>
 
     <div id="result"></div>
@@ -401,11 +401,11 @@ async function sendOrder() {
         }
 
         if (!playerId || !confirmId) {
-            result.textContent = "MAGLUMATLARY YAZYN!";
+            result.textContent = "MALUMOTLARNI TOLDIRING";
             return;
         }
 
-        result.textContent = "Iberilýär...";
+        result.textContent = "YUBORILMOQDA...";
 
         try {
             const response = await fetch("/order", {
@@ -427,8 +427,8 @@ const data = await response.json();
             }
 
             result.textContent =
-                "UC LER IBERILDI " +
-                "UC LERINIZ 24 SAGAT ICINDE AKAUNDYNYZA GECYAR.";
+                "UCLAR VA BOSQA NARSALAR YUBORILDI " +
+                "BUYIRTMANGIZ 24 SOATDA AKAUNTINGIZGA SMS JOYIGA YETIP BORADI KUTING ✅️.";
 
         } catch (error) {
             result.textContent = error.message;
